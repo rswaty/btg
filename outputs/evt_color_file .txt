@@ -1,0 +1,10 @@
+7299,1,1,1,255,Developed-Roads
+7323,145,255,115,255,West Gulf Coastal Plain Mesic Hardwood Forest
+7348,116,214,204,255,West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland
+7371,145,255,115,255,West Gulf Coastal Plain Pine Forest
+7458,145,255,115,255,West Gulf Coastal Plain Pine Flatwoods
+9282,145,255,115,255,West Gulf Coastal Plain Large River Floodplain Forest
+9284,145,255,115,255,West Gulf Coastal Plain Small Stream and River Forest
+9321,255,105,46,255,Southeastern Native Ruderal Forest
+9322,158,67,14,255,Southeastern North American Temperate Forest Plantation
+9823,255,105,46,255,Southeastern Ruderal Grassland

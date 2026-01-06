@@ -1,0 +1,1689 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>VALUE</Description>
+    <Histograms>
+      <HistItem>
+        <HistMin>11</HistMin>
+        <HistMax>310</HistMax>
+        <BucketCount>256</BucketCount>
+        <IncludeOutOfRange>1</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>5745|1054|17126|5136|1029|38|0|0|0|8458|1886|113567|0|0|0|0|0|3631|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|47|2|0|22|94|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|72|255|1282|2604|5519|36252|45530|66884|95627|128352|394803|275477|306584|323230|302624|355258|456390|178537|145362|114755|82323|58754|48233|0|0|0|0|0|0|0|0|0|97|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|2|13|158|334|463|2061|1460|1478|1394|1059|1406|607|515|755|668|785|1003|236|129|52|17|15|17|5|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|19|447|111386|11407|605|43|158|300|431759</HistCounts>
+      </HistItem>
+    </Histograms>
+    <GDALRasterAttributeTable tableType="thematic">
+      <FieldDefn index="0">
+        <Name>VALUE</Name>
+        <Type>0</Type>
+        <Usage>0</Usage>
+      </FieldDefn>
+      <FieldDefn index="1">
+        <Name>CLASSNAMES</Name>
+        <Type>2</Type>
+        <Usage>0</Usage>
+      </FieldDefn>
+      <FieldDefn index="2">
+        <Name>R</Name>
+        <Type>0</Type>
+        <Usage>0</Usage>
+      </FieldDefn>
+      <FieldDefn index="3">
+        <Name>G</Name>
+        <Type>0</Type>
+        <Usage>0</Usage>
+      </FieldDefn>
+      <FieldDefn index="4">
+        <Name>B</Name>
+        <Type>0</Type>
+        <Usage>0</Usage>
+      </FieldDefn>
+      <FieldDefn index="5">
+        <Name>RED</Name>
+        <Type>1</Type>
+        <Usage>0</Usage>
+      </FieldDefn>
+      <FieldDefn index="6">
+        <Name>GREEN</Name>
+        <Type>1</Type>
+        <Usage>0</Usage>
+      </FieldDefn>
+      <FieldDefn index="7">
+        <Name>BLUE</Name>
+        <Type>1</Type>
+        <Usage>0</Usage>
+      </FieldDefn>
+      <Row index="0">
+        <F>-9999</F>
+        <F>Fill-NoData</F>
+        <F>255</F>
+        <F>255</F>
+        <F>255</F>
+        <F>1</F>
+        <F>1</F>
+        <F>1</F>
+      </Row>
+      <Row index="1">
+        <F>11</F>
+        <F>Open Water</F>
+        <F>0</F>
+        <F>0</F>
+        <F>255</F>
+        <F>0</F>
+        <F>0</F>
+        <F>1</F>
+      </Row>
+      <Row index="2">
+        <F>12</F>
+        <F>Snow/Ice</F>
+        <F>159</F>
+        <F>161</F>
+        <F>240</F>
+        <F>0.623529</F>
+        <F>0.631373</F>
+        <F>0.941176</F>
+      </Row>
+      <Row index="3">
+        <F>13</F>
+        <F>Developed-Upland Deciduous Forest</F>
+        <F>64</F>
+        <F>61</F>
+        <F>168</F>
+        <F>0.25098</F>
+        <F>0.239216</F>
+        <F>0.658824</F>
+      </Row>
+      <Row index="4">
+        <F>14</F>
+        <F>Developed-Upland Evergreen Forest</F>
+        <F>68</F>
+        <F>79</F>
+        <F>137</F>
+        <F>0.266667</F>
+        <F>0.309804</F>
+        <F>0.537255</F>
+      </Row>
+      <Row index="5">
+        <F>15</F>
+        <F>Developed-Upland Mixed Forest</F>
+        <F>102</F>
+        <F>119</F>
+        <F>205</F>
+        <F>0.4</F>
+        <F>0.466667</F>
+        <F>0.803922</F>
+      </Row>
+      <Row index="6">
+        <F>16</F>
+        <F>Developed-Upland Herbaceous</F>
+        <F>122</F>
+        <F>142</F>
+        <F>245</F>
+        <F>0.478431</F>
+        <F>0.556863</F>
+        <F>0.960784</F>
+      </Row>
+      <Row index="7">
+        <F>17</F>
+        <F>Developed-Upland Shrubland</F>
+        <F>158</F>
+        <F>170</F>
+        <F>215</F>
+        <F>0.619608</F>
+        <F>0.666667</F>
+        <F>0.843137</F>
+      </Row>
+      <Row index="8">
+        <F>21</F>
+        <F>Developed - Open Space</F>
+        <F>253</F>
+        <F>204</F>
+        <F>211</F>
+        <F>0.992157</F>
+        <F>0.8</F>
+        <F>0.827451</F>
+      </Row>
+      <Row index="9">
+        <F>22</F>
+        <F>Developed - Low Intensity</F>
+        <F>255</F>
+        <F>122</F>
+        <F>143</F>
+        <F>1</F>
+        <F>0.478431</F>
+        <F>0.5607839999999999</F>
+      </Row>
+      <Row index="10">
+        <F>23</F>
+        <F>Developed - Medium Intensity</F>
+        <F>253</F>
+        <F>44</F>
+        <F>79</F>
+        <F>0.992157</F>
+        <F>0.172549</F>
+        <F>0.309804</F>
+      </Row>
+      <Row index="11">
+        <F>24</F>
+        <F>Developed - High Intensity</F>
+        <F>173</F>
+        <F>0</F>
+        <F>28</F>
+        <F>0.678431</F>
+        <F>0</F>
+        <F>0.109804</F>
+      </Row>
+      <Row index="12">
+        <F>25</F>
+        <F>Developed-Roads</F>
+        <F>1</F>
+        <F>1</F>
+        <F>1</F>
+        <F>0.003921</F>
+        <F>0.003921</F>
+        <F>0.003921</F>
+      </Row>
+      <Row index="13">
+        <F>31</F>
+        <F>Barren</F>
+        <F>191</F>
+        <F>191</F>
+        <F>191</F>
+        <F>0.74902</F>
+        <F>0.74902</F>
+        <F>0.74902</F>
+      </Row>
+      <Row index="14">
+        <F>32</F>
+        <F>Quarries-Strip Mines-Gravel Pits-Well and Wind Pads</F>
+        <F>230</F>
+        <F>232</F>
+        <F>250</F>
+        <F>0.901961</F>
+        <F>0.9098039999999999</F>
+        <F>0.980392</F>
+      </Row>
+      <Row index="15">
+        <F>61</F>
+        <F>NASS-Vineyard</F>
+        <F>168</F>
+        <F>0</F>
+        <F>132</F>
+        <F>0.658824</F>
+        <F>0</F>
+        <F>0.517647</F>
+      </Row>
+      <Row index="16">
+        <F>63</F>
+        <F>NASS-Row Crop-Close Grown Crop</F>
+        <F>255</F>
+        <F>245</F>
+        <F>140</F>
+        <F>1</F>
+        <F>0.960784</F>
+        <F>0.54902</F>
+      </Row>
+      <Row index="17">
+        <F>64</F>
+        <F>NASS-Row Crop</F>
+        <F>250</F>
+        <F>255</F>
+        <F>119</F>
+        <F>0.980392</F>
+        <F>1</F>
+        <F>0.466667</F>
+      </Row>
+      <Row index="18">
+        <F>65</F>
+        <F>NASS-Close Grown Crop</F>
+        <F>255</F>
+        <F>237</F>
+        <F>119</F>
+        <F>1</F>
+        <F>0.929412</F>
+        <F>0.466667</F>
+      </Row>
+      <Row index="19">
+        <F>68</F>
+        <F>NASS-Wheat</F>
+        <F>250</F>
+        <F>227</F>
+        <F>163</F>
+        <F>0.980392</F>
+        <F>0.890196</F>
+        <F>0.639216</F>
+      </Row>
+      <Row index="20">
+        <F>69</F>
+        <F>NASS-Aquaculture</F>
+        <F>210</F>
+        <F>255</F>
+        <F>237</F>
+        <F>0.823529</F>
+        <F>1</F>
+        <F>0.929412</F>
+      </Row>
+      <Row index="21">
+        <F>82</F>
+        <F>Cultivated Crops</F>
+        <F>255</F>
+        <F>255</F>
+        <F>120</F>
+        <F>1</F>
+        <F>1</F>
+        <F>0.470588</F>
+      </Row>
+      <Row index="22">
+        <F>100</F>
+        <F>Sparse Vegetation Canopy</F>
+        <F>122</F>
+        <F>127</F>
+        <F>117</F>
+        <F>0.478431</F>
+        <F>0.498039</F>
+        <F>0.458824</F>
+      </Row>
+      <Row index="23">
+        <F>101</F>
+        <F>Tree Height = 1 meter</F>
+        <F>204</F>
+        <F>255</F>
+        <F>153</F>
+        <F>0.8</F>
+        <F>1</F>
+        <F>0.6</F>
+      </Row>
+      <Row index="24">
+        <F>102</F>
+        <F>Tree Height = 2 meters</F>
+        <F>199</F>
+        <F>250</F>
+        <F>147</F>
+        <F>0.780392</F>
+        <F>0.980392</F>
+        <F>0.576471</F>
+      </Row>
+      <Row index="25">
+        <F>103</F>
+        <F>Tree Height = 3 meters</F>
+        <F>192</F>
+        <F>245</F>
+        <F>142</F>
+        <F>0.752941</F>
+        <F>0.960784</F>
+        <F>0.556863</F>
+      </Row>
+      <Row index="26">
+        <F>104</F>
+        <F>Tree Height = 4 meters</F>
+        <F>188</F>
+        <F>242</F>
+        <F>138</F>
+        <F>0.737255</F>
+        <F>0.94902</F>
+        <F>0.541176</F>
+      </Row>
+      <Row index="27">
+        <F>105</F>
+        <F>Tree Height = 5 meters</F>
+        <F>181</F>
+        <F>237</F>
+        <F>133</F>
+        <F>0.709804</F>
+        <F>0.929412</F>
+        <F>0.5215689999999999</F>
+      </Row>
+      <Row index="28">
+        <F>106</F>
+        <F>Tree Height = 6 meters</F>
+        <F>178</F>
+        <F>235</F>
+        <F>129</F>
+        <F>0.698039</F>
+        <F>0.921569</F>
+        <F>0.5058820000000001</F>
+      </Row>
+      <Row index="29">
+        <F>107</F>
+        <F>Tree Height = 7 meters</F>
+        <F>171</F>
+        <F>230</F>
+        <F>124</F>
+        <F>0.670588</F>
+        <F>0.901961</F>
+        <F>0.486275</F>
+      </Row>
+      <Row index="30">
+        <F>108</F>
+        <F>Tree Height = 8 meters</F>
+        <F>168</F>
+        <F>227</F>
+        <F>120</F>
+        <F>0.658824</F>
+        <F>0.890196</F>
+        <F>0.470588</F>
+      </Row>
+      <Row index="31">
+        <F>109</F>
+        <F>Tree Height = 9 meters</F>
+        <F>160</F>
+        <F>222</F>
+        <F>113</F>
+        <F>0.627451</F>
+        <F>0.870588</F>
+        <F>0.443137</F>
+      </Row>
+      <Row index="32">
+        <F>110</F>
+        <F>Tree Height = 10 meters</F>
+        <F>155</F>
+        <F>219</F>
+        <F>110</F>
+        <F>0.607843</F>
+        <F>0.858824</F>
+        <F>0.431373</F>
+      </Row>
+      <Row index="33">
+        <F>111</F>
+        <F>Tree Height = 11 meters</F>
+        <F>150</F>
+        <F>214</F>
+        <F>105</F>
+        <F>0.588235</F>
+        <F>0.839216</F>
+        <F>0.411765</F>
+      </Row>
+      <Row index="34">
+        <F>112</F>
+        <F>Tree Height = 12 meters</F>
+        <F>146</F>
+        <F>212</F>
+        <F>102</F>
+        <F>0.572549</F>
+        <F>0.831373</F>
+        <F>0.4</F>
+      </Row>
+      <Row index="35">
+        <F>113</F>
+        <F>Tree Height = 13 meters</F>
+        <F>141</F>
+        <F>207</F>
+        <F>97</F>
+        <F>0.552941</F>
+        <F>0.811765</F>
+        <F>0.380392</F>
+      </Row>
+      <Row index="36">
+        <F>114</F>
+        <F>Tree Height = 14 meters</F>
+        <F>136</F>
+        <F>204</F>
+        <F>94</F>
+        <F>0.5333329999999999</F>
+        <F>0.8</F>
+        <F>0.368627</F>
+      </Row>
+      <Row index="37">
+        <F>115</F>
+        <F>Tree Height = 15 meters</F>
+        <F>131</F>
+        <F>199</F>
+        <F>90</F>
+        <F>0.513725</F>
+        <F>0.780392</F>
+        <F>0.352941</F>
+      </Row>
+      <Row index="38">
+        <F>116</F>
+        <F>Tree Height = 16 meters</F>
+        <F>127</F>
+        <F>196</F>
+        <F>86</F>
+        <F>0.498039</F>
+        <F>0.7686269999999999</F>
+        <F>0.337255</F>
+      </Row>
+      <Row index="39">
+        <F>117</F>
+        <F>Tree Height = 17 meters</F>
+        <F>119</F>
+        <F>191</F>
+        <F>80</F>
+        <F>0.466667</F>
+        <F>0.74902</F>
+        <F>0.313725</F>
+      </Row>
+      <Row index="40">
+        <F>118</F>
+        <F>Tree Height = 18 meters</F>
+        <F>116</F>
+        <F>189</F>
+        <F>77</F>
+        <F>0.454902</F>
+        <F>0.7411759999999999</F>
+        <F>0.301961</F>
+      </Row>
+      <Row index="41">
+        <F>119</F>
+        <F>Tree Height = 19 meters</F>
+        <F>110</F>
+        <F>184</F>
+        <F>73</F>
+        <F>0.431373</F>
+        <F>0.721569</F>
+        <F>0.286275</F>
+      </Row>
+      <Row index="42">
+        <F>120</F>
+        <F>Tree Height = 20 meters</F>
+        <F>107</F>
+        <F>181</F>
+        <F>71</F>
+        <F>0.419608</F>
+        <F>0.709804</F>
+        <F>0.278431</F>
+      </Row>
+      <Row index="43">
+        <F>121</F>
+        <F>Tree Height = 21 meters</F>
+        <F>101</F>
+        <F>176</F>
+        <F>67</F>
+        <F>0.396078</F>
+        <F>0.690196</F>
+        <F>0.262745</F>
+      </Row>
+      <Row index="44">
+        <F>122</F>
+        <F>Tree Height = 22 meters</F>
+        <F>99</F>
+        <F>173</F>
+        <F>64</F>
+        <F>0.388235</F>
+        <F>0.678431</F>
+        <F>0.25098</F>
+      </Row>
+      <Row index="45">
+        <F>123</F>
+        <F>Tree Height = 23 meters</F>
+        <F>93</F>
+        <F>168</F>
+        <F>61</F>
+        <F>0.364706</F>
+        <F>0.658824</F>
+        <F>0.239216</F>
+      </Row>
+      <Row index="46">
+        <F>124</F>
+        <F>Tree Height = 24 meters</F>
+        <F>87</F>
+        <F>166</F>
+        <F>56</F>
+        <F>0.341176</F>
+        <F>0.65098</F>
+        <F>0.219608</F>
+      </Row>
+      <Row index="47">
+        <F>125</F>
+        <F>Tree Height = 25 meters</F>
+        <F>84</F>
+        <F>161</F>
+        <F>53</F>
+        <F>0.329412</F>
+        <F>0.631373</F>
+        <F>0.207843</F>
+      </Row>
+      <Row index="48">
+        <F>126</F>
+        <F>Tree Height = 26 meters</F>
+        <F>79</F>
+        <F>158</F>
+        <F>51</F>
+        <F>0.309804</F>
+        <F>0.619608</F>
+        <F>0.2</F>
+      </Row>
+      <Row index="49">
+        <F>127</F>
+        <F>Tree Height = 27 meters</F>
+        <F>76</F>
+        <F>153</F>
+        <F>47</F>
+        <F>0.298039</F>
+        <F>0.6</F>
+        <F>0.184314</F>
+      </Row>
+      <Row index="50">
+        <F>128</F>
+        <F>Tree Height = 28 meters</F>
+        <F>71</F>
+        <F>150</F>
+        <F>45</F>
+        <F>0.278431</F>
+        <F>0.588235</F>
+        <F>0.176471</F>
+      </Row>
+      <Row index="51">
+        <F>129</F>
+        <F>Tree Height = 29 meters</F>
+        <F>68</F>
+        <F>145</F>
+        <F>42</F>
+        <F>0.266667</F>
+        <F>0.568627</F>
+        <F>0.164706</F>
+      </Row>
+      <Row index="52">
+        <F>130</F>
+        <F>Tree Height = 30 meters</F>
+        <F>64</F>
+        <F>143</F>
+        <F>40</F>
+        <F>0.25098</F>
+        <F>0.5607839999999999</F>
+        <F>0.156863</F>
+      </Row>
+      <Row index="53">
+        <F>131</F>
+        <F>Tree Height = 31 meters</F>
+        <F>61</F>
+        <F>138</F>
+        <F>37</F>
+        <F>0.239216</F>
+        <F>0.541176</F>
+        <F>0.145098</F>
+      </Row>
+      <Row index="54">
+        <F>132</F>
+        <F>Tree Height = 32 meters</F>
+        <F>56</F>
+        <F>135</F>
+        <F>34</F>
+        <F>0.219608</F>
+        <F>0.529412</F>
+        <F>0.133333</F>
+      </Row>
+      <Row index="55">
+        <F>133</F>
+        <F>Tree Height = 33 meters</F>
+        <F>51</F>
+        <F>130</F>
+        <F>31</F>
+        <F>0.2</F>
+        <F>0.509804</F>
+        <F>0.121569</F>
+      </Row>
+      <Row index="56">
+        <F>134</F>
+        <F>Tree Height = 34 meters</F>
+        <F>49</F>
+        <F>128</F>
+        <F>29</F>
+        <F>0.192157</F>
+        <F>0.501961</F>
+        <F>0.113725</F>
+      </Row>
+      <Row index="57">
+        <F>135</F>
+        <F>Tree Height = 35 meters</F>
+        <F>44</F>
+        <F>122</F>
+        <F>27</F>
+        <F>0.172549</F>
+        <F>0.478431</F>
+        <F>0.105882</F>
+      </Row>
+      <Row index="58">
+        <F>136</F>
+        <F>Tree Height = 36 meters</F>
+        <F>43</F>
+        <F>120</F>
+        <F>25</F>
+        <F>0.168627</F>
+        <F>0.470588</F>
+        <F>0.098039</F>
+      </Row>
+      <Row index="59">
+        <F>137</F>
+        <F>Tree Height = 37 meters</F>
+        <F>38</F>
+        <F>115</F>
+        <F>23</F>
+        <F>0.14902</F>
+        <F>0.45098</F>
+        <F>0.090196</F>
+      </Row>
+      <Row index="60">
+        <F>138</F>
+        <F>Tree Height = 38 meters</F>
+        <F>36</F>
+        <F>112</F>
+        <F>21</F>
+        <F>0.141176</F>
+        <F>0.439216</F>
+        <F>0.082353</F>
+      </Row>
+      <Row index="61">
+        <F>139</F>
+        <F>Tree Height = 39 meters</F>
+        <F>32</F>
+        <F>107</F>
+        <F>18</F>
+        <F>0.12549</F>
+        <F>0.419608</F>
+        <F>0.070588</F>
+      </Row>
+      <Row index="62">
+        <F>140</F>
+        <F>Tree Height = 40 meters</F>
+        <F>28</F>
+        <F>105</F>
+        <F>17</F>
+        <F>0.109804</F>
+        <F>0.411765</F>
+        <F>0.066667</F>
+      </Row>
+      <Row index="63">
+        <F>141</F>
+        <F>Tree Height = 41 meters</F>
+        <F>26</F>
+        <F>99</F>
+        <F>15</F>
+        <F>0.101961</F>
+        <F>0.388235</F>
+        <F>0.058824</F>
+      </Row>
+      <Row index="64">
+        <F>142</F>
+        <F>Tree Height = 42 meters</F>
+        <F>23</F>
+        <F>97</F>
+        <F>14</F>
+        <F>0.090196</F>
+        <F>0.380392</F>
+        <F>0.054902</F>
+      </Row>
+      <Row index="65">
+        <F>143</F>
+        <F>Tree Height = 43 meters</F>
+        <F>21</F>
+        <F>92</F>
+        <F>12</F>
+        <F>0.082353</F>
+        <F>0.360784</F>
+        <F>0.047059</F>
+      </Row>
+      <Row index="66">
+        <F>144</F>
+        <F>Tree Height = 44 meters</F>
+        <F>19</F>
+        <F>89</F>
+        <F>11</F>
+        <F>0.07451000000000001</F>
+        <F>0.34902</F>
+        <F>0.043137</F>
+      </Row>
+      <Row index="67">
+        <F>145</F>
+        <F>Tree Height = 45 meters</F>
+        <F>17</F>
+        <F>84</F>
+        <F>9</F>
+        <F>0.066667</F>
+        <F>0.329412</F>
+        <F>0.035294</F>
+      </Row>
+      <Row index="68">
+        <F>146</F>
+        <F>Tree Height = 46 meters</F>
+        <F>14</F>
+        <F>82</F>
+        <F>8</F>
+        <F>0.054902</F>
+        <F>0.321569</F>
+        <F>0.031373</F>
+      </Row>
+      <Row index="69">
+        <F>147</F>
+        <F>Tree Height = 47 meters</F>
+        <F>11</F>
+        <F>77</F>
+        <F>6</F>
+        <F>0.043137</F>
+        <F>0.301961</F>
+        <F>0.023529</F>
+      </Row>
+      <Row index="70">
+        <F>148</F>
+        <F>Tree Height = 48 meters</F>
+        <F>10</F>
+        <F>74</F>
+        <F>5</F>
+        <F>0.039216</F>
+        <F>0.290196</F>
+        <F>0.019608</F>
+      </Row>
+      <Row index="71">
+        <F>149</F>
+        <F>Tree Height = 49 meters</F>
+        <F>7</F>
+        <F>69</F>
+        <F>4</F>
+        <F>0.027451</F>
+        <F>0.270588</F>
+        <F>0.015686</F>
+      </Row>
+      <Row index="72">
+        <F>150</F>
+        <F>Tree Height = 50 meters</F>
+        <F>6</F>
+        <F>66</F>
+        <F>3</F>
+        <F>0.023529</F>
+        <F>0.258824</F>
+        <F>0.011765</F>
+      </Row>
+      <Row index="73">
+        <F>151</F>
+        <F>Tree Height = 51 meters</F>
+        <F>4</F>
+        <F>61</F>
+        <F>2</F>
+        <F>0.015686</F>
+        <F>0.239216</F>
+        <F>0.007842999999999999</F>
+      </Row>
+      <Row index="74">
+        <F>152</F>
+        <F>Tree Height = 52 meters</F>
+        <F>4</F>
+        <F>59</F>
+        <F>2</F>
+        <F>0.015686</F>
+        <F>0.231373</F>
+        <F>0.007842999999999999</F>
+      </Row>
+      <Row index="75">
+        <F>153</F>
+        <F>Tree Height = 53 meters</F>
+        <F>2</F>
+        <F>54</F>
+        <F>1</F>
+        <F>0.007842999999999999</F>
+        <F>0.211765</F>
+        <F>0.003922</F>
+      </Row>
+      <Row index="76">
+        <F>154</F>
+        <F>Tree Height = 54 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="77">
+        <F>155</F>
+        <F>Tree Height = 55 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="78">
+        <F>156</F>
+        <F>Tree Height = 56 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="79">
+        <F>157</F>
+        <F>Tree Height = 57 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="80">
+        <F>158</F>
+        <F>Tree Height = 58 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="81">
+        <F>159</F>
+        <F>Tree Height = 59 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="82">
+        <F>160</F>
+        <F>Tree Height = 60 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="83">
+        <F>161</F>
+        <F>Tree Height = 61 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="84">
+        <F>162</F>
+        <F>Tree Height = 62 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="85">
+        <F>163</F>
+        <F>Tree Height = 63 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="86">
+        <F>164</F>
+        <F>Tree Height = 64 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="87">
+        <F>165</F>
+        <F>Tree Height = 65 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="88">
+        <F>166</F>
+        <F>Tree Height = 66 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="89">
+        <F>167</F>
+        <F>Tree Height = 67 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="90">
+        <F>168</F>
+        <F>Tree Height = 68 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="91">
+        <F>169</F>
+        <F>Tree Height = 69 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="92">
+        <F>170</F>
+        <F>Tree Height = 70 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="93">
+        <F>171</F>
+        <F>Tree Height = 71 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="94">
+        <F>172</F>
+        <F>Tree Height = 72 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="95">
+        <F>173</F>
+        <F>Tree Height = 73 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="96">
+        <F>174</F>
+        <F>Tree Height = 74 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="97">
+        <F>175</F>
+        <F>Tree Height = 75 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="98">
+        <F>176</F>
+        <F>Tree Height = 76 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="99">
+        <F>177</F>
+        <F>Tree Height = 77 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="100">
+        <F>178</F>
+        <F>Tree Height = 78 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="101">
+        <F>179</F>
+        <F>Tree Height = 79 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="102">
+        <F>180</F>
+        <F>Tree Height = 80 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="103">
+        <F>181</F>
+        <F>Tree Height = 81 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="104">
+        <F>182</F>
+        <F>Tree Height = 82 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="105">
+        <F>183</F>
+        <F>Tree Height = 83 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="106">
+        <F>184</F>
+        <F>Tree Height = 84 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="107">
+        <F>185</F>
+        <F>Tree Height = 85 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="108">
+        <F>186</F>
+        <F>Tree Height = 86 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="109">
+        <F>187</F>
+        <F>Tree Height = 87 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="110">
+        <F>188</F>
+        <F>Tree Height = 88 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="111">
+        <F>189</F>
+        <F>Tree Height = 89 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="112">
+        <F>190</F>
+        <F>Tree Height = 90 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="113">
+        <F>191</F>
+        <F>Tree Height = 91 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="114">
+        <F>192</F>
+        <F>Tree Height = 92 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="115">
+        <F>193</F>
+        <F>Tree Height = 93 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="116">
+        <F>194</F>
+        <F>Tree Height = 94 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="117">
+        <F>195</F>
+        <F>Tree Height = 95 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="118">
+        <F>196</F>
+        <F>Tree Height = 96 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="119">
+        <F>197</F>
+        <F>Tree Height = 97 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="120">
+        <F>198</F>
+        <F>Tree Height = 98 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="121">
+        <F>199</F>
+        <F>Tree Height &gt;= 99 meters</F>
+        <F>0</F>
+        <F>51</F>
+        <F>0</F>
+        <F>0</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="122">
+        <F>201</F>
+        <F>Shrub Height = 0.1 meter</F>
+        <F>212</F>
+        <F>178</F>
+        <F>125</F>
+        <F>0.831373</F>
+        <F>0.698039</F>
+        <F>0.490196</F>
+      </Row>
+      <Row index="123">
+        <F>202</F>
+        <F>Shrub Height = 0.2 meter</F>
+        <F>212</F>
+        <F>174</F>
+        <F>121</F>
+        <F>0.831373</F>
+        <F>0.682353</F>
+        <F>0.47451</F>
+      </Row>
+      <Row index="124">
+        <F>203</F>
+        <F>Shrub Height = 0.3 meter</F>
+        <F>209</F>
+        <F>166</F>
+        <F>117</F>
+        <F>0.819608</F>
+        <F>0.65098</F>
+        <F>0.458824</F>
+      </Row>
+      <Row index="125">
+        <F>204</F>
+        <F>Shrub Height = 0.4 meter</F>
+        <F>209</F>
+        <F>161</F>
+        <F>113</F>
+        <F>0.819608</F>
+        <F>0.631373</F>
+        <F>0.443137</F>
+      </Row>
+      <Row index="126">
+        <F>205</F>
+        <F>Shrub Height = 0.5 meter</F>
+        <F>207</F>
+        <F>155</F>
+        <F>109</F>
+        <F>0.811765</F>
+        <F>0.607843</F>
+        <F>0.427451</F>
+      </Row>
+      <Row index="127">
+        <F>206</F>
+        <F>Shrub Height = 0.6 meter</F>
+        <F>207</F>
+        <F>149</F>
+        <F>105</F>
+        <F>0.811765</F>
+        <F>0.584314</F>
+        <F>0.411765</F>
+      </Row>
+      <Row index="128">
+        <F>207</F>
+        <F>Shrub Height = 0.7 meter</F>
+        <F>204</F>
+        <F>145</F>
+        <F>102</F>
+        <F>0.8</F>
+        <F>0.568627</F>
+        <F>0.4</F>
+      </Row>
+      <Row index="129">
+        <F>208</F>
+        <F>Shrub Height = 0.8 meter</F>
+        <F>201</F>
+        <F>137</F>
+        <F>97</F>
+        <F>0.788235</F>
+        <F>0.537255</F>
+        <F>0.380392</F>
+      </Row>
+      <Row index="130">
+        <F>209</F>
+        <F>Shrub Height = 0.9 meter</F>
+        <F>201</F>
+        <F>134</F>
+        <F>95</F>
+        <F>0.788235</F>
+        <F>0.52549</F>
+        <F>0.372549</F>
+      </Row>
+      <Row index="131">
+        <F>210</F>
+        <F>Shrub Height = 1 meter</F>
+        <F>199</F>
+        <F>126</F>
+        <F>90</F>
+        <F>0.780392</F>
+        <F>0.494118</F>
+        <F>0.352941</F>
+      </Row>
+      <Row index="132">
+        <F>211</F>
+        <F>Shrub Height = 1.1 meters</F>
+        <F>196</F>
+        <F>121</F>
+        <F>86</F>
+        <F>0.7686269999999999</F>
+        <F>0.47451</F>
+        <F>0.337255</F>
+      </Row>
+      <Row index="133">
+        <F>212</F>
+        <F>Shrub Height = 1.2 meters</F>
+        <F>196</F>
+        <F>115</F>
+        <F>82</F>
+        <F>0.7686269999999999</F>
+        <F>0.45098</F>
+        <F>0.321569</F>
+      </Row>
+      <Row index="134">
+        <F>213</F>
+        <F>Shrub Height = 1.3 meters</F>
+        <F>194</F>
+        <F>110</F>
+        <F>79</F>
+        <F>0.760784</F>
+        <F>0.431373</F>
+        <F>0.309804</F>
+      </Row>
+      <Row index="135">
+        <F>214</F>
+        <F>Shrub Height = 1.4 meters</F>
+        <F>191</F>
+        <F>105</F>
+        <F>77</F>
+        <F>0.74902</F>
+        <F>0.411765</F>
+        <F>0.301961</F>
+      </Row>
+      <Row index="136">
+        <F>215</F>
+        <F>Shrub Height = 1.5 meters</F>
+        <F>191</F>
+        <F>100</F>
+        <F>73</F>
+        <F>0.74902</F>
+        <F>0.392157</F>
+        <F>0.286275</F>
+      </Row>
+      <Row index="137">
+        <F>216</F>
+        <F>Shrub Height = 1.6 meters</F>
+        <F>189</F>
+        <F>94</F>
+        <F>70</F>
+        <F>0.7411759999999999</F>
+        <F>0.368627</F>
+        <F>0.27451</F>
+      </Row>
+      <Row index="138">
+        <F>217</F>
+        <F>Shrub Height = 1.7 meters</F>
+        <F>186</F>
+        <F>89</F>
+        <F>67</F>
+        <F>0.7294119999999999</F>
+        <F>0.34902</F>
+        <F>0.262745</F>
+      </Row>
+      <Row index="139">
+        <F>218</F>
+        <F>Shrub Height = 1.8 meters</F>
+        <F>184</F>
+        <F>83</F>
+        <F>62</F>
+        <F>0.721569</F>
+        <F>0.32549</F>
+        <F>0.243137</F>
+      </Row>
+      <Row index="140">
+        <F>219</F>
+        <F>Shrub Height = 1.9 meters</F>
+        <F>184</F>
+        <F>79</F>
+        <F>61</F>
+        <F>0.721569</F>
+        <F>0.309804</F>
+        <F>0.239216</F>
+      </Row>
+      <Row index="141">
+        <F>220</F>
+        <F>Shrub Height = 2.0 meters</F>
+        <F>181</F>
+        <F>72</F>
+        <F>58</F>
+        <F>0.709804</F>
+        <F>0.282353</F>
+        <F>0.227451</F>
+      </Row>
+      <Row index="142">
+        <F>221</F>
+        <F>Shrub Height = 2.1 meters</F>
+        <F>179</F>
+        <F>68</F>
+        <F>55</F>
+        <F>0.7019609999999999</F>
+        <F>0.266667</F>
+        <F>0.215686</F>
+      </Row>
+      <Row index="143">
+        <F>222</F>
+        <F>Shrub Height = 2.2 meters</F>
+        <F>176</F>
+        <F>61</F>
+        <F>51</F>
+        <F>0.690196</F>
+        <F>0.239216</F>
+        <F>0.2</F>
+      </Row>
+      <Row index="144">
+        <F>223</F>
+        <F>Shrub Height = 2.3 meters</F>
+        <F>173</F>
+        <F>57</F>
+        <F>49</F>
+        <F>0.678431</F>
+        <F>0.223529</F>
+        <F>0.192157</F>
+      </Row>
+      <Row index="145">
+        <F>224</F>
+        <F>Shrub Height = 2.4 meters</F>
+        <F>173</F>
+        <F>51</F>
+        <F>47</F>
+        <F>0.678431</F>
+        <F>0.2</F>
+        <F>0.184314</F>
+      </Row>
+      <Row index="146">
+        <F>225</F>
+        <F>Shrub Height = 2.5 meters</F>
+        <F>171</F>
+        <F>47</F>
+        <F>44</F>
+        <F>0.670588</F>
+        <F>0.184314</F>
+        <F>0.172549</F>
+      </Row>
+      <Row index="147">
+        <F>226</F>
+        <F>Shrub Height = 2.6 meters</F>
+        <F>168</F>
+        <F>39</F>
+        <F>41</F>
+        <F>0.658824</F>
+        <F>0.152941</F>
+        <F>0.160784</F>
+      </Row>
+      <Row index="148">
+        <F>227</F>
+        <F>Shrub Height = 2.7 meters</F>
+        <F>166</F>
+        <F>33</F>
+        <F>40</F>
+        <F>0.65098</F>
+        <F>0.129412</F>
+        <F>0.156863</F>
+      </Row>
+      <Row index="149">
+        <F>228</F>
+        <F>Shrub Height = 2.8 meters</F>
+        <F>163</F>
+        <F>26</F>
+        <F>38</F>
+        <F>0.639216</F>
+        <F>0.101961</F>
+        <F>0.14902</F>
+      </Row>
+      <Row index="150">
+        <F>229</F>
+        <F>Shrub Height = 2.9 meters</F>
+        <F>161</F>
+        <F>18</F>
+        <F>34</F>
+        <F>0.631373</F>
+        <F>0.070588</F>
+        <F>0.133333</F>
+      </Row>
+      <Row index="151">
+        <F>230</F>
+        <F>Shrub Height &gt;= 3.0 meters</F>
+        <F>158</F>
+        <F>0</F>
+        <F>32</F>
+        <F>0.619608</F>
+        <F>0</F>
+        <F>0.12549</F>
+      </Row>
+      <Row index="152">
+        <F>301</F>
+        <F>Herb Height = 0.1 meter</F>
+        <F>255</F>
+        <F>204</F>
+        <F>102</F>
+        <F>1</F>
+        <F>0.8</F>
+        <F>0.4</F>
+      </Row>
+      <Row index="153">
+        <F>302</F>
+        <F>Herb Height = 0.2 meter</F>
+        <F>255</F>
+        <F>186</F>
+        <F>89</F>
+        <F>1</F>
+        <F>0.7294119999999999</F>
+        <F>0.34902</F>
+      </Row>
+      <Row index="154">
+        <F>303</F>
+        <F>Herb Height = 0.3 meter</F>
+        <F>255</F>
+        <F>169</F>
+        <F>77</F>
+        <F>1</F>
+        <F>0.662745</F>
+        <F>0.301961</F>
+      </Row>
+      <Row index="155">
+        <F>304</F>
+        <F>Herb Height = 0.4 meter</F>
+        <F>255</F>
+        <F>150</F>
+        <F>64</F>
+        <F>1</F>
+        <F>0.588235</F>
+        <F>0.25098</F>
+      </Row>
+      <Row index="156">
+        <F>305</F>
+        <F>Herb Height = 0.5 meter</F>
+        <F>255</F>
+        <F>133</F>
+        <F>51</F>
+        <F>1</F>
+        <F>0.5215689999999999</F>
+        <F>0.2</F>
+      </Row>
+      <Row index="157">
+        <F>306</F>
+        <F>Herb Height = 0.6 meter</F>
+        <F>255</F>
+        <F>112</F>
+        <F>41</F>
+        <F>1</F>
+        <F>0.439216</F>
+        <F>0.160784</F>
+      </Row>
+      <Row index="158">
+        <F>307</F>
+        <F>Herb Height = 0.7 meter</F>
+        <F>255</F>
+        <F>92</F>
+        <F>28</F>
+        <F>1</F>
+        <F>0.360784</F>
+        <F>0.109804</F>
+      </Row>
+      <Row index="159">
+        <F>308</F>
+        <F>Herb Height = 0.8 meter</F>
+        <F>255</F>
+        <F>73</F>
+        <F>18</F>
+        <F>1</F>
+        <F>0.286275</F>
+        <F>0.070588</F>
+      </Row>
+      <Row index="160">
+        <F>309</F>
+        <F>Herb Height = 0.9 meter</F>
+        <F>255</F>
+        <F>51</F>
+        <F>0</F>
+        <F>1</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+      <Row index="161">
+        <F>310</F>
+        <F>Herb Height &gt;= 1 meter</F>
+        <F>255</F>
+        <F>51</F>
+        <F>0</F>
+        <F>1</F>
+        <F>0.2</F>
+        <F>0</F>
+      </Row>
+    </GDALRasterAttributeTable>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">11</MDI>
+      <MDI key="STATISTICS_MAXIMUM">310</MDI>
+      <MDI key="STATISTICS_MEAN">139.10083750763</MDI>
+      <MDI key="STATISTICS_STDDEV">69.35969963018</MDI>
+      <MDI key="STATISTICS_MEDIAN">116.529412</MDI>
+      <MDI key="STATISTICS_COUNT">4153395.000000</MDI>
+      <MDI key="STATISTICS_SKIPFACTORX">1</MDI>
+      <MDI key="STATISTICS_SKIPFACTORY">1</MDI>
+      <MDI key="STATISTICS_EXCLUDEDVALUES"></MDI>
+      <MDI key="STATISTICS_COVARIANCES">4810.767932788808</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

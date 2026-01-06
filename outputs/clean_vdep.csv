@@ -1,0 +1,151 @@
+"","model_label","model_code","ref_label","ref_percent","bps_name","current_percent"
+"1","13230_32_36_37_44_45_98_A","13230_32_36_37_44_45_98","A",4,"West Gulf Coastal Plain Mesic Hardwood Forest",1
+"2","13230_32_36_37_44_45_98_B","13230_32_36_37_44_45_98","B",23,"West Gulf Coastal Plain Mesic Hardwood Forest",18
+"3","13230_32_36_37_44_45_98_C","13230_32_36_37_44_45_98","C",12,"West Gulf Coastal Plain Mesic Hardwood Forest",31
+"4","13230_32_36_37_44_45_98_D","13230_32_36_37_44_45_98","D",24,"West Gulf Coastal Plain Mesic Hardwood Forest",0
+"5","13230_32_36_37_44_45_98_E","13230_32_36_37_44_45_98","E",37,"West Gulf Coastal Plain Mesic Hardwood Forest",0
+"6","13230_32_36_37_44_45_98_Agriculture","13230_32_36_37_44_45_98","Agriculture",0,"West Gulf Coastal Plain Mesic Hardwood Forest",0
+"7","13230_32_36_37_44_45_98_Developed","13230_32_36_37_44_45_98","Developed",0,"West Gulf Coastal Plain Mesic Hardwood Forest",2
+"8","13230_32_36_37_44_45_98_Water","13230_32_36_37_44_45_98","Water",0,"West Gulf Coastal Plain Mesic Hardwood Forest",0
+"9","13230_32_36_37_44_45_98_UN","13230_32_36_37_44_45_98","UN",0,"West Gulf Coastal Plain Mesic Hardwood Forest",0
+"10","13230_32_36_37_44_45_98_UE","13230_32_36_37_44_45_98","UE",0,"West Gulf Coastal Plain Mesic Hardwood Forest",44
+"11","13390_36_37_98_A","13390_36_37_98","A",14,"West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland",50
+"12","13390_36_37_98_B","13390_36_37_98","B",2,"West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland",0
+"13","13390_36_37_98_C","13390_36_37_98","C",84,"West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland",0
+"14","13390_36_37_98_D","13390_36_37_98","D",NA,"West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland",0
+"15","13390_36_37_98_E","13390_36_37_98","E",NA,"West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland",0
+"16","13390_36_37_98_Agriculture","13390_36_37_98","Agriculture",0,"West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland",50
+"17","13390_36_37_98_Developed","13390_36_37_98","Developed",0,"West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland",0
+"18","13390_36_37_98_Water","13390_36_37_98","Water",0,"West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland",0
+"19","13390_36_37_98_UN","13390_36_37_98","UN",0,"West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland",0
+"20","13390_36_37_98_UE","13390_36_37_98","UE",0,"West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland",0
+"21","13480_37_45_98_A","13480_37_45_98","A",7,"West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland",2
+"22","13480_37_45_98_B","13480_37_45_98","B",4,"West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland",4
+"23","13480_37_45_98_C","13480_37_45_98","C",16,"West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland",21
+"24","13480_37_45_98_D","13480_37_45_98","D",67,"West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland",0
+"25","13480_37_45_98_E","13480_37_45_98","E",6,"West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland",0
+"26","13480_37_45_98_Agriculture","13480_37_45_98","Agriculture",0,"West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland",0
+"27","13480_37_45_98_Developed","13480_37_45_98","Developed",0,"West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland",5
+"28","13480_37_45_98_Water","13480_37_45_98","Water",0,"West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland",0
+"29","13480_37_45_98_UN","13480_37_45_98","UN",0,"West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland",0
+"30","13480_37_45_98_UE","13480_37_45_98","UE",0,"West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland",64
+"31","13710_32_36_37_45_98_A","13710_32_36_37_45_98","A",10,"West Gulf Coastal Plain Pine-Hardwood Forest",2
+"32","13710_32_36_37_45_98_B","13710_32_36_37_45_98","B",10,"West Gulf Coastal Plain Pine-Hardwood Forest",7
+"33","13710_32_36_37_45_98_C","13710_32_36_37_45_98","C",22,"West Gulf Coastal Plain Pine-Hardwood Forest",26
+"34","13710_32_36_37_45_98_D","13710_32_36_37_45_98","D",54,"West Gulf Coastal Plain Pine-Hardwood Forest",0
+"35","13710_32_36_37_45_98_E","13710_32_36_37_45_98","E",4,"West Gulf Coastal Plain Pine-Hardwood Forest",0
+"36","13710_32_36_37_45_98_Agriculture","13710_32_36_37_45_98","Agriculture",0,"West Gulf Coastal Plain Pine-Hardwood Forest",0
+"37","13710_32_36_37_45_98_Developed","13710_32_36_37_45_98","Developed",0,"West Gulf Coastal Plain Pine-Hardwood Forest",4
+"38","13710_32_36_37_45_98_Water","13710_32_36_37_45_98","Water",0,"West Gulf Coastal Plain Pine-Hardwood Forest",0
+"39","13710_32_36_37_45_98_UN","13710_32_36_37_45_98","UN",0,"West Gulf Coastal Plain Pine-Hardwood Forest",0
+"40","13710_32_36_37_45_98_UE","13710_32_36_37_45_98","UE",0,"West Gulf Coastal Plain Pine-Hardwood Forest",58
+"41","13780_37_44_A","13780_37_44","A",11,"West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland",1
+"42","13780_37_44_B","13780_37_44","B",3,"West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland",0
+"43","13780_37_44_C","13780_37_44","C",18,"West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland",7
+"44","13780_37_44_D","13780_37_44","D",63,"West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland",36
+"45","13780_37_44_E","13780_37_44","E",5,"West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland",0
+"46","13780_37_44_Agriculture","13780_37_44","Agriculture",0,"West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland",9
+"47","13780_37_44_Developed","13780_37_44","Developed",0,"West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland",5
+"48","13780_37_44_Water","13780_37_44","Water",0,"West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland",0
+"49","13780_37_44_UN","13780_37_44","UN",0,"West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland",0
+"50","13780_37_44_UE","13780_37_44","UE",0,"West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland",38
+"51","14290_37_45_A","14290_37_45","A",23,"West Gulf Coastal Plain Southern Calcareous Prairie",1
+"52","14290_37_45_B","14290_37_45","B",59,"West Gulf Coastal Plain Southern Calcareous Prairie",1
+"53","14290_37_45_C","14290_37_45","C",18,"West Gulf Coastal Plain Southern Calcareous Prairie",29
+"54","14290_37_45_D","14290_37_45","D",NA,"West Gulf Coastal Plain Southern Calcareous Prairie",0
+"55","14290_37_45_E","14290_37_45","E",NA,"West Gulf Coastal Plain Southern Calcareous Prairie",0
+"56","14290_37_45_Agriculture","14290_37_45","Agriculture",0,"West Gulf Coastal Plain Southern Calcareous Prairie",0
+"57","14290_37_45_Developed","14290_37_45","Developed",0,"West Gulf Coastal Plain Southern Calcareous Prairie",9
+"58","14290_37_45_Water","14290_37_45","Water",0,"West Gulf Coastal Plain Southern Calcareous Prairie",0
+"59","14290_37_45_UN","14290_37_45","UN",0,"West Gulf Coastal Plain Southern Calcareous Prairie",0
+"60","14290_37_45_UE","14290_37_45","UE",0,"West Gulf Coastal Plain Southern Calcareous Prairie",56
+"61","14340_37_98_A","14340_37_98","A",23,"Texas-Louisiana Coastal Prairie",3
+"62","14340_37_98_B","14340_37_98","B",60,"Texas-Louisiana Coastal Prairie",0
+"63","14340_37_98_C","14340_37_98","C",7,"Texas-Louisiana Coastal Prairie",0
+"64","14340_37_98_D","14340_37_98","D",10,"Texas-Louisiana Coastal Prairie",0
+"65","14340_37_98_E","14340_37_98","E",NA,"Texas-Louisiana Coastal Prairie",0
+"66","14340_37_98_Agriculture","14340_37_98","Agriculture",0,"Texas-Louisiana Coastal Prairie",1
+"67","14340_37_98_Developed","14340_37_98","Developed",0,"Texas-Louisiana Coastal Prairie",5
+"68","14340_37_98_Water","14340_37_98","Water",0,"Texas-Louisiana Coastal Prairie",0
+"69","14340_37_98_UN","14340_37_98","UN",0,"Texas-Louisiana Coastal Prairie",48
+"70","14340_37_98_UE","14340_37_98","UE",0,"Texas-Louisiana Coastal Prairie",40
+"71","14510_37_98_A","14510_37_98","A",16,"West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods",1
+"72","14510_37_98_B","14510_37_98","B",10,"West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods",10
+"73","14510_37_98_C","14510_37_98","C",23,"West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods",12
+"74","14510_37_98_D","14510_37_98","D",48,"West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods",0
+"75","14510_37_98_E","14510_37_98","E",3,"West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods",0
+"76","14510_37_98_Agriculture","14510_37_98","Agriculture",0,"West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods",0
+"77","14510_37_98_Developed","14510_37_98","Developed",0,"West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods",3
+"78","14510_37_98_Water","14510_37_98","Water",0,"West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods",0
+"79","14510_37_98_UN","14510_37_98","UN",0,"West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods",0
+"80","14510_37_98_UE","14510_37_98","UE",0,"West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods",70
+"81","14580_37_44_45_98_A","14580_37_44_45_98","A",13,"West Gulf Coastal Plain Pine-Hardwood Flatwoods",3
+"82","14580_37_44_45_98_B","14580_37_44_45_98","B",10,"West Gulf Coastal Plain Pine-Hardwood Flatwoods",0
+"83","14580_37_44_45_98_C","14580_37_44_45_98","C",18,"West Gulf Coastal Plain Pine-Hardwood Flatwoods",33
+"84","14580_37_44_45_98_D","14580_37_44_45_98","D",53,"West Gulf Coastal Plain Pine-Hardwood Flatwoods",0
+"85","14580_37_44_45_98_E","14580_37_44_45_98","E",6,"West Gulf Coastal Plain Pine-Hardwood Flatwoods",0
+"86","14580_37_44_45_98_Agriculture","14580_37_44_45_98","Agriculture",0,"West Gulf Coastal Plain Pine-Hardwood Flatwoods",0
+"87","14580_37_44_45_98_Developed","14580_37_44_45_98","Developed",0,"West Gulf Coastal Plain Pine-Hardwood Flatwoods",3
+"88","14580_37_44_45_98_Water","14580_37_44_45_98","Water",0,"West Gulf Coastal Plain Pine-Hardwood Flatwoods",0
+"89","14580_37_44_45_98_UN","14580_37_44_45_98","UN",0,"West Gulf Coastal Plain Pine-Hardwood Flatwoods",0
+"90","14580_37_44_45_98_UE","14580_37_44_45_98","UE",0,"West Gulf Coastal Plain Pine-Hardwood Flatwoods",58
+"91","14730_32_37_44_A","14730_32_37_44","A",10,"Gulf and Atlantic Coastal Plain Floodplain Systems",4
+"92","14730_32_37_44_B","14730_32_37_44","B",16,"Gulf and Atlantic Coastal Plain Floodplain Systems",28
+"93","14730_32_37_44_C","14730_32_37_44","C",43,"Gulf and Atlantic Coastal Plain Floodplain Systems",3
+"94","14730_32_37_44_D","14730_32_37_44","D",31,"Gulf and Atlantic Coastal Plain Floodplain Systems",32
+"95","14730_32_37_44_E","14730_32_37_44","E",NA,"Gulf and Atlantic Coastal Plain Floodplain Systems",0
+"96","14730_32_37_44_Agriculture","14730_32_37_44","Agriculture",0,"Gulf and Atlantic Coastal Plain Floodplain Systems",0
+"97","14730_32_37_44_Developed","14730_32_37_44","Developed",0,"Gulf and Atlantic Coastal Plain Floodplain Systems",1
+"98","14730_32_37_44_Water","14730_32_37_44","Water",0,"Gulf and Atlantic Coastal Plain Floodplain Systems",0
+"99","14730_32_37_44_UN","14730_32_37_44","UN",0,"Gulf and Atlantic Coastal Plain Floodplain Systems",0
+"100","14730_32_37_44_UE","14730_32_37_44","UE",0,"Gulf and Atlantic Coastal Plain Floodplain Systems",29
+"101","14740_32_37_44_45_98_A","14740_32_37_44_45_98","A",14,"Gulf and Atlantic Coastal Plain Small Stream Riparian Systems",2
+"102","14740_32_37_44_45_98_B","14740_32_37_44_45_98","B",19,"Gulf and Atlantic Coastal Plain Small Stream Riparian Systems",47
+"103","14740_32_37_44_45_98_C","14740_32_37_44_45_98","C",67,"Gulf and Atlantic Coastal Plain Small Stream Riparian Systems",1
+"104","14740_32_37_44_45_98_D","14740_32_37_44_45_98","D",NA,"Gulf and Atlantic Coastal Plain Small Stream Riparian Systems",0
+"105","14740_32_37_44_45_98_E","14740_32_37_44_45_98","E",NA,"Gulf and Atlantic Coastal Plain Small Stream Riparian Systems",0
+"106","14740_32_37_44_45_98_Agriculture","14740_32_37_44_45_98","Agriculture",0,"Gulf and Atlantic Coastal Plain Small Stream Riparian Systems",0
+"107","14740_32_37_44_45_98_Developed","14740_32_37_44_45_98","Developed",0,"Gulf and Atlantic Coastal Plain Small Stream Riparian Systems",2
+"108","14740_32_37_44_45_98_Water","14740_32_37_44_45_98","Water",0,"Gulf and Atlantic Coastal Plain Small Stream Riparian Systems",0
+"109","14740_32_37_44_45_98_UN","14740_32_37_44_45_98","UN",0,"Gulf and Atlantic Coastal Plain Small Stream Riparian Systems",0
+"110","14740_32_37_44_45_98_UE","14740_32_37_44_45_98","UE",0,"Gulf and Atlantic Coastal Plain Small Stream Riparian Systems",46
+"111","14800_36_37_44_A","14800_36_37_44","A",8,"Gulf and Atlantic Coastal Plain Swamp Systems",3
+"112","14800_36_37_44_B","14800_36_37_44","B",29,"Gulf and Atlantic Coastal Plain Swamp Systems",27
+"113","14800_36_37_44_C","14800_36_37_44","C",19,"Gulf and Atlantic Coastal Plain Swamp Systems",34
+"114","14800_36_37_44_D","14800_36_37_44","D",44,"Gulf and Atlantic Coastal Plain Swamp Systems",2
+"115","14800_36_37_44_E","14800_36_37_44","E",NA,"Gulf and Atlantic Coastal Plain Swamp Systems",0
+"116","14800_36_37_44_Agriculture","14800_36_37_44","Agriculture",0,"Gulf and Atlantic Coastal Plain Swamp Systems",0
+"117","14800_36_37_44_Developed","14800_36_37_44","Developed",0,"Gulf and Atlantic Coastal Plain Swamp Systems",1
+"118","14800_36_37_44_Water","14800_36_37_44","Water",0,"Gulf and Atlantic Coastal Plain Swamp Systems",0
+"119","14800_36_37_44_UN","14800_36_37_44","UN",0,"Gulf and Atlantic Coastal Plain Swamp Systems",0
+"120","14800_36_37_44_UE","14800_36_37_44","UE",0,"Gulf and Atlantic Coastal Plain Swamp Systems",30
+"121","14900_37_98_A","14900_37_98","A",72,"Gulf and Atlantic Coastal Plain Tidal Marsh Systems",0
+"122","14900_37_98_B","14900_37_98","B",28,"Gulf and Atlantic Coastal Plain Tidal Marsh Systems",0
+"123","14900_37_98_C","14900_37_98","C",NA,"Gulf and Atlantic Coastal Plain Tidal Marsh Systems",0
+"124","14900_37_98_D","14900_37_98","D",NA,"Gulf and Atlantic Coastal Plain Tidal Marsh Systems",0
+"125","14900_37_98_E","14900_37_98","E",NA,"Gulf and Atlantic Coastal Plain Tidal Marsh Systems",0
+"126","14900_37_98_Agriculture","14900_37_98","Agriculture",0,"Gulf and Atlantic Coastal Plain Tidal Marsh Systems",0
+"127","14900_37_98_Developed","14900_37_98","Developed",0,"Gulf and Atlantic Coastal Plain Tidal Marsh Systems",0
+"128","14900_37_98_Water","14900_37_98","Water",0,"Gulf and Atlantic Coastal Plain Tidal Marsh Systems",0
+"129","14900_37_98_UN","14900_37_98","UN",0,"Gulf and Atlantic Coastal Plain Tidal Marsh Systems",0
+"130","14900_37_98_UE","14900_37_98","UE",0,"Gulf and Atlantic Coastal Plain Tidal Marsh Systems",100
+"131","15060_37_44_A","15060_37_44","A",3,"West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods",3
+"132","15060_37_44_B","15060_37_44","B",15,"West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods",1
+"133","15060_37_44_C","15060_37_44","C",51,"West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods",11
+"134","15060_37_44_D","15060_37_44","D",31,"West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods",20
+"135","15060_37_44_E","15060_37_44","E",NA,"West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods",0
+"136","15060_37_44_Agriculture","15060_37_44","Agriculture",0,"West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods",0
+"137","15060_37_44_Developed","15060_37_44","Developed",0,"West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods",2
+"138","15060_37_44_Water","15060_37_44","Water",0,"West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods",0
+"139","15060_37_44_UN","15060_37_44","UN",0,"West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods",0
+"140","15060_37_44_UE","15060_37_44","UE",0,"West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods",59
+"141","15190_32_35_36_37_A","15190_32_35_36_37","A",14,"East-Central Texas Plains Post Oak Savanna and Woodland",6
+"142","15190_32_35_36_37_B","15190_32_35_36_37","B",6,"East-Central Texas Plains Post Oak Savanna and Woodland",0
+"143","15190_32_35_36_37_C","15190_32_35_36_37","C",4,"East-Central Texas Plains Post Oak Savanna and Woodland",1
+"144","15190_32_35_36_37_D","15190_32_35_36_37","D",58,"East-Central Texas Plains Post Oak Savanna and Woodland",5
+"145","15190_32_35_36_37_E","15190_32_35_36_37","E",18,"East-Central Texas Plains Post Oak Savanna and Woodland",40
+"146","15190_32_35_36_37_Agriculture","15190_32_35_36_37","Agriculture",0,"East-Central Texas Plains Post Oak Savanna and Woodland",0
+"147","15190_32_35_36_37_Developed","15190_32_35_36_37","Developed",0,"East-Central Texas Plains Post Oak Savanna and Woodland",5
+"148","15190_32_35_36_37_Water","15190_32_35_36_37","Water",0,"East-Central Texas Plains Post Oak Savanna and Woodland",0
+"149","15190_32_35_36_37_UN","15190_32_35_36_37","UN",0,"East-Central Texas Plains Post Oak Savanna and Woodland",0
+"150","15190_32_35_36_37_UE","15190_32_35_36_37","UE",0,"East-Central Texas Plains Post Oak Savanna and Woodland",41

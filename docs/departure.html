@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Vegetation Departure – LANDFIRE-Powered Landscape Assessment</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b758ccaa5987ceb1b75504551e579abf.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-ffa9a6279353761231ec249df0a7fdd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-24772959a0e306aba8d7698078628ce7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link href="site_libs/htmltools-fill-0.5.8.1/fill.css" rel="stylesheet">
+
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+
+<link href="site_libs/datatables-css-0.0.0/datatables-crosstalk.css" rel="stylesheet">
+
+<script src="site_libs/datatables-binding-0.33/datatables.js"></script>
+
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+
+<link href="site_libs/dt-core-1.13.6/css/jquery.dataTables.min.css" rel="stylesheet">
+
+<link href="site_libs/dt-core-1.13.6/css/jquery.dataTables.extra.css" rel="stylesheet">
+
+<script src="site_libs/dt-core-1.13.6/js/jquery.dataTables.min.js"></script>
+
+<link href="site_libs/crosstalk-1.2.1/css/crosstalk.min.css" rel="stylesheet">
+
+<script src="site_libs/crosstalk-1.2.1/js/crosstalk.min.js"></script>
+
+
+
+<link rel="stylesheet" href="styles-darkly.css">
+<link rel="stylesheet" href="styles-flatly.css">
+</head>
+
+<body class="nav-fixed quarto-dark"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = true;
+    const darkModeDefault = authorPrefersDark;
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">LANDFIRE-Powered Landscape Assessment</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./past.html"> 
+<span class="menu-text">Past</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./present.html"> 
+<span class="menu-text">Present</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./departure.html" aria-current="page"> 
+<span class="menu-text">Departure</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#biophysical-settings-and-succession-classes-within-the-vegetation-departure-calculation" id="toc-biophysical-settings-and-succession-classes-within-the-vegetation-departure-calculation" class="nav-link active" data-scroll-target="#biophysical-settings-and-succession-classes-within-the-vegetation-departure-calculation">Biophysical Settings and Succession Classes within the Vegetation Departure calculation</a></li>
+  <li><a href="#succession-class-descriptions" id="toc-succession-class-descriptions" class="nav-link" data-scroll-target="#succession-class-descriptions">Succession Class Descriptions</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Vegetation Departure</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="biophysical-settings-and-succession-classes-within-the-vegetation-departure-calculation" class="level3">
+<h3 class="anchored" data-anchor-id="biophysical-settings-and-succession-classes-within-the-vegetation-departure-calculation">Biophysical Settings and Succession Classes within the Vegetation Departure calculation</h3>
+<p>Using LANDFIRE’s Biophysical Settings spatial data to essentially map ‘ecosystem habitats’ and state-and-transition models to estimate the expected historical amounts of their succession classes we can estimate reference conditions under natural disturbance regimes. We can then quantify current succession class amounts with LANDFIRE’s succession class data. Below are succession class charts that allow for an exploration of which classes are over or under represented.</p>
+<p>LANDFIRE’s Succession Classes Product:</p>
+<blockquote class="blockquote">
+<p><em>characterizes current vegetation conditions with respect to the vegetation species composition (leaf-form and life-form, primarily), cover, and height ranges of the successional states that occur within each Biophysical Settings (BPS). SClass can also represent uncharacteristic vegetation components, including exotic species, tree plantations, canopy cover, etc. These components are not found within the compositional or structural variability of successional states defined for a BPS.</em> <a href="https://www.landfire.gov/vegetation/sclass" target="blank">Read more</a>.</p>
+</blockquote>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="departure_files/figure-html/sclass chart-1.png" class="img-fluid figure-img" width="960"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="succession-class-descriptions" class="level2">
+<h2 class="anchored" data-anchor-id="succession-class-descriptions">Succession Class Descriptions</h2>
+<p>Below is a table of the Succession Class descriptions for the Biophysical Settings charted above. For complete Biophysical Settings descriptions see links on <a href="./past.html" target="blank">Past</a> page.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-102293d03e716264207b" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-102293d03e716264207b">{"x":{"filter":"none","vertical":false,"data":[["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45"],["West Gulf Coastal Plain Mesic Hardwood Forest","West Gulf Coastal Plain Mesic Hardwood Forest","West Gulf Coastal Plain Mesic Hardwood Forest","West Gulf Coastal Plain Mesic Hardwood Forest","West Gulf Coastal Plain Mesic Hardwood Forest","West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland","West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland","West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland","West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland","West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland","West Gulf Coastal Plain Pine-Hardwood Forest","West Gulf Coastal Plain Pine-Hardwood Forest","West Gulf Coastal Plain Pine-Hardwood Forest","West Gulf Coastal Plain Pine-Hardwood Forest","West Gulf Coastal Plain Pine-Hardwood Forest","West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland","West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland","West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland","West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland","West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland","Texas-Louisiana Coastal Prairie","Texas-Louisiana Coastal Prairie","Texas-Louisiana Coastal Prairie","Texas-Louisiana Coastal Prairie","West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods","West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods","West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods","West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods","West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods","West Gulf Coastal Plain Pine-Hardwood Flatwoods","West Gulf Coastal Plain Pine-Hardwood Flatwoods","West Gulf Coastal Plain Pine-Hardwood Flatwoods","West Gulf Coastal Plain Pine-Hardwood Flatwoods","West Gulf Coastal Plain Pine-Hardwood Flatwoods","Gulf and Atlantic Coastal Plain Floodplain Systems","Gulf and Atlantic Coastal Plain Floodplain Systems","Gulf and Atlantic Coastal Plain Floodplain Systems","Gulf and Atlantic Coastal Plain Floodplain Systems","Gulf and Atlantic Coastal Plain Small Stream Riparian Systems","Gulf and Atlantic Coastal Plain Small Stream Riparian Systems","Gulf and Atlantic Coastal Plain Small Stream Riparian Systems","Gulf and Atlantic Coastal Plain Swamp Systems","Gulf and Atlantic Coastal Plain Swamp Systems","Gulf and Atlantic Coastal Plain Swamp Systems","Gulf and Atlantic Coastal Plain Swamp Systems"],["13230_32_36_37_44_45_98","13230_32_36_37_44_45_98","13230_32_36_37_44_45_98","13230_32_36_37_44_45_98","13230_32_36_37_44_45_98","13480_37_45_98","13480_37_45_98","13480_37_45_98","13480_37_45_98","13480_37_45_98","13710_32_36_37_45_98","13710_32_36_37_45_98","13710_32_36_37_45_98","13710_32_36_37_45_98","13710_32_36_37_45_98","13780_37_44","13780_37_44","13780_37_44","13780_37_44","13780_37_44","14340_37_98","14340_37_98","14340_37_98","14340_37_98","14510_37_98","14510_37_98","14510_37_98","14510_37_98","14510_37_98","14580_37_44_45_98","14580_37_44_45_98","14580_37_44_45_98","14580_37_44_45_98","14580_37_44_45_98","14730_32_37_44","14730_32_37_44","14730_32_37_44","14730_32_37_44","14740_32_37_44_45_98","14740_32_37_44_45_98","14740_32_37_44_45_98","14800_36_37_44","14800_36_37_44","14800_36_37_44","14800_36_37_44"],["A","B","C","D","E","A","B","C","D","E","A","B","C","D","E","A","B","C","D","E","A","B","C","D","A","B","C","D","E","A","B","C","D","E","A","B","C","D","A","B","C","A","B","C","D"],["Early1:ALL","Mid1:CLS","Mid1:OPN","Late1:OPN","Late1:CLS","Early1:ALL","Mid1:CLS","Mid1:OPN","Late1:OPN","Late1:CLS","Early1:ALL","Mid1:CLS","Mid1:OPN","Late1:OPN","Late1:CLS","Early1:ALL","Mid1:CLS","Mid1:OPN","Late1:OPN","Late1:CLS","Early1:ALL","Mid1:CLS","Mid1:OPN","Late1:CLS","Early1:ALL","Mid1:CLS","Mid1:OPN","Late1:OPN","Late1:CLS","Early1:ALL","Mid1:CLS","Mid1:OPN","Late1:OPN","Late1:CLS","Early1:ALL","Mid1:CLS","Late1:CLS","Late1:OPN","Early1:ALL","Mid1:CLS","Late1:CLS","Early1:ALL","Mid1:CLS","Late1:OPN","Late1:CLS"],["Oak regeneration with grass/forb regrowth. Quercus spp., mixed hardwood shrubs, ( Chasmanthium  sessiliflorum ) , sedges ( Carex spp.) , and forbs with weedy component.","Mid-development class dominated by mixed hardwood trees and shrubs. Dense overstory of Quercus alba, Q. rubra , Q. sinuata , Q. velutina , Tilia  caroliniana , Carya  tomentosa , Liquidambar styraciflua , Fraxinus  americana , and Nyssa sylvatica . Mid-story species include Q. alba, Q. rubra , T. caroliniana , C. tomentosa , Cornus  florida , Ostrya  virginiana , Acer rubrum , and Carpinus  caroliniana . Shrubs are sparse . Callicarpa americana is a dominant shrub species.","Open mid-development class. Open canopy dominated by fire-tolerant oak species. Open overstory and limited midstory . Discontin uous herbaceous component. Mean fire return interval divided between replacement (rare) and surface fire.","Mature open canopy mixed hardwood woodland to savanna. Very limited midstory . Well - developed herbaceous understory governed by percent canopy closure. Made up of diverse grass and forb species.  Ground fires maintaining herbaceous understory and fire intolerant midstory species. Gaps in canopy mainly from windfall. Replacement wind event s (tornados) would rarely occur. M ost of the fire bein g surface fire.","Mature closed canopy mixed hardwood forest. Dense midstory . Sparse shade-tolerant herbaceous understory. Rare replacement events like fire combined with drought and tornados rarely occur. T he majority of fire is low intensity . Mixed fire will occasionally open the canopy.","Class A includes canopy gaps, mostly from a single tree to a one- quarter acre in size , with p ine regeneration . The ground cover is pre dominantly native grasses.","Class B is characterized b y patches, most ly one-quarter acre or less of canopy pines , and a substantial component of hardwoods or other pine species encroaching in the absence of fire. Hardwood and encroaching pine cov er is &gt; 50% .","Class C includes patches, most ly  one-quarter acre or less  in size, with canopy pines and a minimal hardwood component due to frequent fire. The ground cover is dominated by grasses. The pine canopy cover ranges from 25-75%.","Class D includes patches, most ly one-quarter acre or le ss in size , with older canopy pines and a minimal component of hardwoods. The ground cover is dominated by grasses. P ine canopy cover ranges from 25-75%. Canopy closure will take considerable time . M id - story closure will take place over time in many areas.","Class E is characterized by patches with older canopy pines , and a substantial component of hardwoods or pines other than longleaf in either the overstory or understory. The ground cover is shrubby or sparse. Hardwood and encroaching pine cover is &gt; 50%. A very dense tall shrub component of species such as Iex vomitoria, Calicarpa  Americana , and Myrica cerifera typically devel ops. Height ranges from 85-100ft .","Pine/oak regeneration with grass/forb regrowth. P. taeda , P. echinata , Quercus spp., mixed hardwood shrubs, blackberry ( Rubus spp.), various Andropogon  spp., Carex spp. , and forbs with weedy component. Frequent s urface fires and occasional replacement fires are the disturbance factors in this class .","Mid-development class dominated by Pinus spp . and mixed hardwood trees and shrubs. Dense overstory and midstory . Sparse understory with little to no herbaceous component. There are abundant woody vines. S u rface fires are frequent, and there are occasional mixed fires, insect outbreaks , and rare wind events in this class.","Open mid-development class. Open canopy dominated by Pinus spp . and fire-tolerant oak species. Open o verstory and limited midstory . There is a c ontinuous herbaceous component. S u rface fires are frequent, but re placement fires are rare.","Mature open canopy mixed pine/mixed hardwood woodland to savanna. Depending on soil properties, pine or oak may be dominant canopy species. Very limited midstory (mixed hardwoods, little pine regeneration). Well- developed herbaceous understory is governed by percent canopy closure and is made up of diverse gr ass and forb species. S u rface fires are frequent, and there are o ccas ional mixed fires. Re placement fire is rare, as are insect outbreaks , which generally take out the o lder trees.","Mature closed canopy loblo lly pine/mixed hardwood forest with a d ense midstory (mixed hardwoods, with some pine regeneration). The understory is composed of s parse shad e-tolerant herbaceous species . Mesic, see page , and swale areas. S u rface fires are frequent, and there are o cca sional mixed fire s and minor insect outbreaks. R eplacement fire and major in sect outbreaks are rare.","Pine/oak regeneration with grass/forb regrowth. Pinus echinata , Quercus  spp , mixed hardwood shrubs, various Andropogon  spp and forbs with weedy component. Barrens, because of edaphic effects, have little to no woody vegetation and sparse herbaceous vegetation; and/or have large uniform patches of Riddellâ€™s spike moss. Frequent s urface fire maintains this class. Ice and wind storms will replace this class .","Overstory composed of Q. margaretta , Q. incana , and P. echinata . Midstory composed of same species as overstory and Q. arkansana , farkleberry ( Vaccinium arboreum ). Low-intensity fire occurs in this class .","With low-severity surface fires at intervals &lt;5yrs this class will maintain its open canopy. Open canopy with sparse mid-story and well-developed, very diverse grass-forb layer.","The sandhill ridgetops and upper slopes support dry sandhill woodland which has a stunted gnarly canopy of oaks ( Q. margaretta , Q. incana , Q. marilandica , Q. arkansana ). Open canopy with sparse mid-story and well-developed, very diverse grass-forb layer.","Closed canopy with mid-story, tolerant shrubs, and little to no grass-forb layer. Low-intensity fire will maintain this class .","Open class after a recent burn. \" Sweet \" regrowth that may occasionally be grazed (local intensive grazing). Cover of bare ground, forbs and annuals will be higher in this state . Post - fire community that is short duration (often weeks-depending on time of burning) before transitioning into one of the other community stages. Succession after inundation with water proceeds in a different manner through a sedge t hen bunchgrass stage. Grazing by bison , and herbivory by geese ,  occur s frequently in this class since the regrowth is the ideal food source for nu trition. Flooding maintain s this class. NOTE : most of the grazing will occur in this box. Native ungulates will concentrate on recently burned patches. Although ecologically very important , grazing is not included in this model because it would be closely associated  spatially and temporally with burned patches.","Class occurs a few years after disturbance . Mix of live and standing dead herbaceous biomass . Cover dominated by grasses. This class will persist without disturbances, replacement fire and grazing by bison and herbivory by geese will occur frequently in this class since the regrowth is the ideal food source for nutrition. Flooding will mai ntain this class . This class move s toward an open state without fire. NOTE : grazing is not explicitly included in this model. Local grazing would lengthen the fire return interval. This model assumes an intact grassland landscape with episodic , not chronic , grazing pressure.","Re placement fire occurs. Flooding events moves the system back to grass dominance . Tallgrass dominate s but with a persistent woody component ;  tillering and overall plant vigor reduced by mulching effect from accumulation of ungrazed , unburned plant litter. Over short periods of fire exclusion , woody encroachment will occur rapidly . The woody element will also increase following drought and over-utilization of herbaceous plants. Can go from tree seedling/sapling to large trees (D class). M aximum height is probably closer to 2m .","'Un-bu rned' a few years after the burn . The grass component is reduced or eliminated by the shrub canopy closure. Modera te intensity mixed fire will open the canopy.","Class A includes canopy gaps, mostly from a single tree to a quarter acre in size, with pine regeneration up to a few years old if present . The ground cover is predominantly native grasses. Longleaf regener ation cover is generally 30% or less . The higher percentages are local situations. Dominant lifeform is herbaceous. Longleaf pine present in grass stage and young saplings only. Frequent surfac e fires create opportunities for longleaf pines to escape their prolo nged juvenile stage . Fire exclusion leads to a closed state , an â€œ alternate succession â€ pathway associated with increased cover of fire-sensitive woody species.","Class B is the closed \"shrub/woody encroachment box\" with infrequent fire. Tree encroachment will follow , with continued fire exclusion over time. (This class includes bayheads that are found along streams and are naturally wet enough to exclude fire.)  Replacement fires occur , and mixed fires will open the stand .","Class C is characterized by patches, most a quarter acre or less, of canopy pines. Frequent surface fires in the herbaceous layer maintain this class . Rare replacement fires do occur .","Class D includes canopy pines. The ground cover is dominated by grasses. The pine canopy is relatively open . Frequen t surface fire s in the herbaceous layer maintai n this class. This system will move to  a closed state w ith lack of fire. Rare replacement fires occur, and rare  s evere wind/  weathe r events can also move the system back to a regeneration state .","Class E includes patches, most a quarter acre or le ss, with canopy pines . The ground cover consists of pine litter with sparse grasses and herbs. The shrub layer and lower midstory consist  of dense to moderately open shrub thickets and sapling trees. Common species in this layer are Pinus taeda (loblolly pine), Nyssa sylvatica (black gum), sweet gum, Acer rubrum (red maple), Q. falcata (southern red oak), Q. Nigra (water oak), Q. laurifolia (laurel oak), Q. Stellata (post oak), Ilex vomitoria (yaupon), Morella cerifera (wax myrtle), etc. The overstory consists of longleaf with emerging loblolly, water oak , and sweetgum. Rare replacement fires and severe w ind/weather events can move this system back to a regeneration stage . Mixed fires occur and will open the forest .","All sites, post-fire grass regrowth, grass seedlings, forbs and hardwood sprouting. Little bluestem, panic grasses, composites, oaks, red maple and black gum. Saline barrens, glades, prairies would be included in this class.","Dense, thick stands of loblolly pine poles intermixed with oaks and other hardwoods. Fuel loads high, with prominent ladder fuels and deep layers of needles on forest floor. Little herbaceous vegetation due to intense shading and thick layers of needles on forest floor.","A two-layered open woodland (canopy and herbaceous) dominated by loblolly pine, with various hardwoods (oaks, red maple, black gum) present as shrubs or sprouts. Diverse ground layer composed of grasses and forbs. Ground layer becomes more diverse as more sunlight reaches the ground layer.","Two-layered open woodland (canopy and herbaceous) dominated by loblolly pine, with various hardwoods (oaks, red maple, black gum) present as shrubs or sprouts. Very diverse ground layer composed of many species of grasses and forbs. Shortleaf pine becomes more abundant than loblolly pine with age of stand due to longer life span and greater fire to lerance.","Dense, thick stands of mature loblolly pine intermixed with oaks and other hardwoods. Vines (especially Vitis  rotundifolia and Gelsemium sempervirens ) prominent. Mid canopy and shrub layer prominent. With prominent ladder fuels and deep layers of needles on forest floor. Little herbaceous vegetation due to intense shading and thick layers of needles on forest floor.","This class includes small - scale windfall gaps (the principal method of regeneration in mature bottomland hardwood forests in the absence of larger scale disturbance), large - scale catastrophic wind disturbance (tornado es and hurricane s ), water impoundment and inundation (caused by channel blockage mainly due to beaver activity), and catastrophic stand replacement during major flood events and rare fire events . Infrequen t surface fire occurs in this class .","This class is a mid - seral stage bottomland hardwood forest with a closed canopy. Replacement fire and mixed fire are rare in thi s state . Infrequ ent surface fire has little impact . Other replacement disturbances include large - scale catastrophic wind disturbance (tornado es an d hurricane s ) , water impoundment and inundation (caused by channel blockage mainly due to beaver activity), and major flood events .","This class is a mature, late - seral , closed - canopy bottomland hardwood forest. Replacement fire is r are in this state . Infreq uent surface fire has little impact on the canopy . Mixed f ire is rare but can open the stand. Other rare disturbances occur ,  including large - scale catastrophic wind disturbance (tornado es and hu rricane s ) , water impoundment and inundation (caused by channel blockage mainly due to beaver activity), and major flood events . Insects contribute minimally to thinning effect here .","This class occurs through overstory decline in old - growth stages, combined with reproductive failure. Replacement fire is very ra re . Mixed fires occur but are rare . Replacement events such as flooding and weather events also likely oc cur . Infreq uent surface fire , floo ding, insect infestation , and windthrow have little impact on the canopy . Also included in this category is the transitional recovery of these stands after disturbances, such that they are open understory for a few years, transitioning through the seral p rocesses to a closed canopy .","Surface fires occur infrequently. Mixed and re placement fires are rare . Blowdown from storms, insect damage, flooding, and other events leave the area in a variety of conditions. Class could vary from bare ground created when a flooded beaver pond drains to a tangle of down timber created by blowdown or timber harvest. The structure forms as these open areas begin to regenerate to forest. For the first few years a tangle of wetland and streamside vegetation dominates the area. Carex species, other sedges, and wetland forbs such as Rhexia invade forming an initial mat of dense herbs. As trees begin to penetrate this mass, a varied mix of Loblolly Pine, Sweet Gum, Red Maple and other species grow. Species vary widely by soil and hydrology. The fast growing vegetation may be reset to age zero when beavers return and flood small areas .","Surface fires and mixed fires maintain the class. Species vary so widely in the mid stage of this BpS difficulty exists in describing the overstory. Often loblolly pine has captured the sunlight shading out other species, but other shade tolerant species may dominate, such as red maple. The class is best defined by tree height and diameter. Hydrology varies widely, from somewhat dry lower slopes adjoining streams which are infrequently flooded, to baygalls which are perennially wet, to sites along larger streams with swampy backwater channels, bayous and braided stream form.","Mature stands of this BpS vary widely in species composition. Drier sites may have white oak, loblolly pine, black oak ( Quercus velutina ), etc. These dry sites occur in the full gradient of streams, from smaller to larger channels in this area. In this setting either soils or topography may contribute to the dryness of the site. For example, a deeply channeled large stream in an area with some slope in the floodplain might both be infrequently flooded and still support white oak as the flooding is brief. As the moisture gradient trends wetter, sweet gum, loblolly pine and red maple become more dominant. At the wetter end, where backwater sloughs and bayous wind through the floodplain, a more typical wetland overstory forms with loblolly pine, American beech, southern magnolia, and in the wettest areas such as long term beaver ponds, cypress. Numerous other species present vary widely in dominance from place to place, including laurel oak, willow oak, black willow, red maple, eastern hophornbeam, American hornbeam, American holly, and rarely a local subdominant of bigleaf magnolia. The fire maintained canebreaks occur infrequently in this BpS under current conditions.","Seedlings, saplings and some sprouts on drier sites, in openings created by flood scouring, changed stream courses, wind damage, or, infrequently, fire. Primarily composed of major overstory species with transient herbaceous plants and shrubs, small trees and woody vines; the latter, woody group occurring more often on drier sites.","The class is d ominated by young to early mature canopy species with a few obligate midstory species on less frequently flooded sites. Longer hydroperiod sites at least seasonally flooded and typically display a single, closed canopy layer.","Early to, more often, late mature open canopy in long-term flooded conditions. Created during wet periods that prevent replacement of mortality.","Early to late mature closed canopy generally occurring as a single overstory layer, particularly on wetter sites. Drier sites will contain some midstory and young overstory species."]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th> <\/th>\n      <th>Biophysical Setting<\/th>\n      <th>Model Code<\/th>\n      <th>Class<\/th>\n      <th>Class Label<\/th>\n      <th>Description<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"columnDefs":[{"targets":3,"render":"function(data, type, row, meta) {\n      return type === 'display' && data.length > 50 ? \n        '<span title=\"' + data + '\">' + data.substr(0, 50) + '...<\/span>' : data;\n    }"},{"orderable":false,"targets":0},{"name":" ","targets":0},{"name":"Biophysical Setting","targets":1},{"name":"Model Code","targets":2},{"name":"Class","targets":3},{"name":"Class Label","targets":4},{"name":"Description","targets":5}],"autoWidth":true,"lengthMenu":[[5,10,-1],["5","10","All"]],"order":[],"orderClasses":false}},"evals":["options.columnDefs.0.render"],"jsHooks":[]}</script>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

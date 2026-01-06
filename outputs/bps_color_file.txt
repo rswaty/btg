@@ -1,0 +1,9 @@
+1446,102,119,205,255,Gulf and Atlantic Coastal Plain Floodplain Systems
+1447,171,185,235,255,Gulf and Atlantic Coastal Plain Small Stream Riparian Systems
+1448,102,212,179,255,Gulf and Atlantic Coastal Plain Swamp Systems
+1443,219,163,223,255,Texas-Louisiana Coastal Prairie
+1435,181,158,143,255,West Gulf Coastal Plain Mesic Hardwood Forest
+1445,99,235,97,255,West Gulf Coastal Plain Pine-Hardwood Flatwoods
+1438,100,168,0,255,West Gulf Coastal Plain Pine-Hardwood Forest
+1437,112,127,0,255,West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland
+1444,68,242,0,255,West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods

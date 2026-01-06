@@ -1,0 +1,17 @@
+"","VALUE","Freq","BPS_CODE","ZONE","BPS_MODEL","BPS_NAME","GROUPVEG","FRI_REPLAC","FRI_MIXED","FRI_SURFAC","FRI_ALLFIR","PRC_REPLAC","PRC_MIXED","PRC_SURFAC","FRG_NEW","R","G","B","RED","GREEN","BLUE","ACRES","REL_PERCENT"
+"1",1444,1086307,14510,37,"14510_37_98","West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods","Riparian",144,177,2,2,2,1,97,"I-A",68,242,0,0.266667,0.94902,0,241589,26.2
+"2",1437,931028,13480,37,"13480_37_45_98","West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland","Conifer",630,783,4,4,1,1,98,"I-A",112,127,0,0.439216,0.498039,0,207056,22.4
+"3",1446,847118,14730,37,"14730_32_37_44","Gulf and Atlantic Coastal Plain Floodplain Systems","Riparian",393,257,49,37,10,15,75,"III-A",102,119,205,0.4,0.466667,0.803922,188395,20.4
+"4",1438,508277,13710,37,"13710_32_36_37_45_98","West Gulf Coastal Plain Pine-Hardwood Forest","Hardwood-Conifer",121,64,5,4,4,7,89,"I-A",100,168,0,0.392157,0.658824,0,113038,12.2
+"5",1447,310307,14740,37,"14740_32_37_44_45_98","Gulf and Atlantic Coastal Plain Small Stream Riparian Systems","Riparian",431,129,50,33,8,26,66,"I-C",171,185,235,0.670588,0.72549,0.921569,69011,7.5
+"6",1435,231598,13230,37,"13230_32_36_37_44_45_98","West Gulf Coastal Plain Mesic Hardwood Forest","Hardwood",271,90,23,17,7,19,74,"I-C",181,158,143,0.709804,0.619608,0.560784,51506,5.6
+"7",1448,59182,14800,37,"14800_36_37_44","Gulf and Atlantic Coastal Plain Swamp Systems","Riparian",1020,-9999,685,410,40,-9999,60,"V-A",102,212,179,0.4,0.831373,0.701961,13162,1.4
+"8",1443,45616,14340,37,"14340_37_98","Texas-Louisiana Coastal Prairie","Grassland",5,98,-9999,5,95,5,-9999,"II-A",219,163,223,0.858824,0.639216,0.87451,10145,1.1
+"9",1445,42875,14580,37,"14580_37_44_45_98","West Gulf Coastal Plain Pine-Hardwood Flatwoods","Hardwood-Conifer",179,104,5,5,3,4,93,"I-A",99,235,97,0.388235,0.921569,0.380392,9535,1
+"10",1439,39408,13780,37,"13780_37_44","West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland","Hardwood-Conifer",159,390,5,5,3,1,96,"I-A",209,217,0,0.819608,0.85098,0,8764,0.9
+"11",1442,14943,14290,37,"14290_37_45","West Gulf Coastal Plain Southern Calcareous Prairie","Grassland",5,-9999,28,4,86,-9999,14,"II-A",255,36,158,1,0.141176,0.619608,3323,0.4
+"12",1450,17948,15060,37,"15060_37_44","West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods","Hardwood",308,130,38,27,9,21,70,"I-C",38,115,0,0.14902,0.45098,0,3992,0.4
+"13",1451,13022,15190,37,"15190_32_35_36_37","East-Central Texas Plains Post Oak Savanna and Woodland","Hardwood",57,53,5,4,8,8,84,"I-A",207,148,10,0.811765,0.580392,0.039216,2896,0.3
+"14",11,5745,11,0,"0","Open Water","Open Water",-9999,-9999,-9999,-9999,-9999,-9999,-9999,"-9999",0,0,255,0,0,1,1278,0.1
+"15",1436,4,13390,37,"13390_36_37_98","West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland","Hardwood",89,-9999,24,19,21,-9999,79,"I-C",219,69,223,0.858824,0.270588,0.87451,1,0
+"16",1449,17,14900,37,"14900_37_98","Gulf and Atlantic Coastal Plain Tidal Marsh Systems","Riparian",11,-9999,-9999,11,100,-9999,-9999,"II-B",255,235,0,1,0.921569,0,4,0
